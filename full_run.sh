@@ -24,10 +24,10 @@ done
 
 sleep 15
 
-for index in $(seq 0 $total_es) ; do
-    echo $index
-    xterm -hold -e "./je.sh $index" &
-    sleep 5
-done
+# for index in $(seq 0 $total_es) ; do
+#     echo $index
+#     xterm -hold -e "./je.sh $index" &
+#     sleep 5
+# done
 
 exit
