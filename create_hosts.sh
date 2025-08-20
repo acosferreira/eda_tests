@@ -2,9 +2,10 @@
 
 # Configurações
 CONTROLLER_URL="https://platform.cus-fd4y0d.aws.ansiblecloud.com"
-API_TOKEN="hKhmN3DLWnmJuIiz1ycTOS12ERPfqK"
-INVENTORY_ID=1   
-NUM_HOSTS=600    # Número total de hosts a criar
+# API_TOKEN="hKhmN3DLWnmJuIiz1ycTOS12ERPfqK"
+API_TOKEN="DHhHhThmAOdRA8cTtliCHSz5cofyEn"
+INVENTORY_ID=401   
+NUM_HOSTS=500    # Número total de hosts a criar
 BATCH_SIZE=100    
 # Cabeçalhos para autenticação
 
@@ -12,7 +13,8 @@ AUTH="Authorization: Bearer $API_TOKEN"
 HEAD="Content-Type: application/json"
 
 # URL da API de Hosts
-HOSTS_URL="https://platform.cus-fd4y0d.aws.ansiblecloud.com/api/controller/v2/hosts/"
+#HOSTS_URL="https://platform.cus-fd4y0d.aws.ansiblecloud.com/api/controller/v2/hosts/"
+HOSTS_URL="https://platform.cus-2gvvt3.aws.ansiblecloud.com/api/controller/v2/hosts/"
 
 # Função para criar hosts em lotes
 create_hosts() {
